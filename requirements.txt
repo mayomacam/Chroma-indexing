@@ -1,0 +1,6 @@
+chromadb==1.5.9
+langchain-chroma
+langchain-core
+langchain-text-splitters
+lxml
+sentence-transformers
